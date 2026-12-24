@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About me</title>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; text-align: center; margin-top: 50px; }
+  </style>
+</head>
+<body>
+  <h1>Viktor Shishkoski</h1>
+  <p>Computer Science and Engineering</p>
+  <p>I use OneDrive every day to store and sync my files. It is <b>SaaS</b>.</p>
+  <p id="today"></p>
+  <a href="index.html">Back home</a>
+  <script>
+    document.getElementById("today").textContent =
+      "Today is " + new Date().toLocaleDateString();
+  </script>
+</body>
+</html>
